@@ -1,20 +1,18 @@
-# FAQ
-
-## Why you made this script?
+# Why you made this script?
 
 Well... I was having issues with two specific bugs on proton, the first one is related to installing games in other drives: https://github.com/ValveSoftware/steam-runtime/issues/470 and the second one is the fact that *%command%* doesn't work with non-steam games: https://github.com/ValveSoftware/steam-for-linux/issues/6046.
 
 The easy way was to run proton with an independent prefix other than Steam defaults. But that requires setting up several variables, so I made this script that detects some stuff automatically and make proton behave very similar to wine.
 
-## What can I run with protonlaunch
+# What can I run with protonlaunch
 
 I've tested proton and it seems to behave similarly to Wine, so anything that runs on Wine should run fine under Proton with protonlaunch. Check [ProtonDB](https://www.protondb.com/) for more information.
 
-## Can I run this script without Steam?
+# Can I run this script without Steam?
 
 I did some tests with Steam closed and Proton seems to work fine without Steam, but the Proton version on Steam is meant to be run with Steam, so I recommend you always run it with Steam open.
 
-## Can I change the default prefix path?
+# Can I change the default prefix path?
 
 This was the most important part for me, so the short answer is **YES**, you can. You can specify a prefix path to any folder you want using `STEAM_COMPAT_DATA_PATH` or `PROTONPREFIX`. By default Steam uses `STEAM_COMPAT_DATA_PATH` to determine the default prefix path, but to shorten the command I also linked `PROTONPREFIX`. You can use any of the, but the default variable will always take precedence if present.
 
@@ -26,7 +24,7 @@ You can set the prefix like wine
 env PROTONPREFIX="/your/prefix/path" protonlaunch your-program
 ```
 
-## I've installed Proton in another path
+# I've installed Proton in another path
 
 If you take a look at your library management you will notice you can install Proton in any Steam library folder. Protonlaunch will try to find all your Proton versions installed on all your libraries, but it may fail. You can add extra library paths by setting the `PL_LIBRARY_PATH` variable to the Steam libraries you have Proton installed. The sintax is similar to posix [PATH](https://en.wikipedia.org/wiki/PATH_(variable)#Unix_and_Unix-like) environment variable.
 
@@ -37,7 +35,7 @@ env PL_LIBRARY_PATH="/your/steam/library/path:/your/other/steam/library/path" pr
 
 Your Steam library path is the folder before the `steamapps` folder. By default Steam names it `SteamLibrary` but that name can be changed.
 
-## Can I change the proton version?
+# Can I change the proton version?
 
 By default protonlaunch will automatically detect and use the newest version of Proton in your Steam Libraries. This is only useful if you have a single proton installation in your Steam Library since that's the most common use case and protonlaunch will always prefer stable releases over Proton Experimental. The version being used will be visible in the CLI.
 
@@ -49,7 +47,7 @@ env _PROTON_VERSION="Proton 6.3" protonlaunch your-program
 
 The version specified is the name of the *proton* folder on `your-steam-library/steamapps/common/`.
 
-## Protonlaunch is not detecting my Steam installation
+# Protonlaunch is not detecting my Steam installation
 
 Steam installs itself at `${HOME}/.local/share/Steam` or `${HOME}/.steam/steam` and Protonlaunch uses some tricks to try and find your Steam install location even if its not one of those but this might fail. **You need to launch Steam at least once** to install all files on your steam path.
 
@@ -61,7 +59,7 @@ env PL_STEAM_PATH="/your/steam/installation" protonlaunch your-program
 
 If Steam is not found you'll receive the following error message: `unable to find Steam path, please set PL_STEAM_PATH`.
 
-## Can I redistribute this script / license information
+# Can I redistribute this script / license information
 
 **YES**, Protonlaunch is distributed under the BSD-Three Clause license which allows the following rights:
 
