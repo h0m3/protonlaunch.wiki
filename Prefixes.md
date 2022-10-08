@@ -58,4 +58,8 @@ To allow proton to keep track and update your prefix there is a `version` file w
 
 # Security
 
-Although wine / proton prefixes looks a lot like 
+Although wine / proton prefixes looks a lot like containers or sandboxes that isolate your application thats could not be further than the truth. Windows applications running inside a prefix have full access to your unix system with the same privileges as the user running the program.
+
+Most of the time windows applications dont know what to do with that data but that doesn't make those prefixes safe. You should avoid at all cost running software from unknown sources like you would on any computer unless you're running another protection layer like a restricted user with minimal write permission and access to no external processes on your machine. For instance, a proper container / vm.
+
+So to make sure *PREFIXES ARE NOT CONTAINERS OR SANDBOXES AND WONT ISOLATE YOUR APPLICATION*
