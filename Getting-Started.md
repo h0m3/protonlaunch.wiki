@@ -74,4 +74,4 @@ Most of what i've talked about here is translatable to running wine directly. Si
 
 You should install a single application on each prefix. Prefixes are very cheap in disk storage and since you may need to install specific patches for your programs or set specific Windows versions so you don't want a program messing with another and breaking everything. Its a good practice to create a environment for each software on Wine and Proton.
 
-If you're familiar with [docker](https://www.docker.com/) you already know that you dont run your webserver in the same container as your database. Wine / Proton follows the same principle.
+If you're familiar with [docker](https://www.docker.com/) you already know that you dont run your webserver in the same container as your database. Wine / Proton follows the same principle, although [prefixes aren't sandboxes](https://github.com/h0m3/protonlaunch/wiki/Prefixes#security).
