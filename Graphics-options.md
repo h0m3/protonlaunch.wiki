@@ -38,7 +38,25 @@ Similar to DLSS, DXR is experimental and may not work or break your game.
 
 # Multiple GPUs
 
-To be written :)
+If you're running a laptop with multiple GPUs you'll see that proton most of the time wont run with the correct driver. Thats independent of you using a [Mux Switch](https://www.howtogeek.com/780933/what-is-a-mux-switch-in-a-gaming-laptop/) or something like [Optimus](https://www.nvidia.com/en-us/geforce/technologies/optimus/) / Bumblebee.
+
+Thats because you have more than one driver installed and the optirun / primusrun commands are designed with OpenGL in mind. Since 90% of what you'll run on Proton rely on Vulkan you may start to run your applications with the wrong driver and in turn the wrong graphics card.
+
+Vulkan uses something called an ICD file to determine which libraries should be loaded. And what driver should be loaded from that. That gives you some powers and also some issues.
+
+One huge advantage is that Bumblebee / Primus is not needed for Vulkan applications, if you point your application to the correct driver with the correct ICD file it should just run with that specific GPU.
+
+The disavantage is that normally vulkan doesn't know which driver to use, specially if multiple GPUs are available. Running with the wrong card or not running at all are possibilities.
+
+You can checkout what graphics card is currently running using your operating system `vulkaninfo` command (you may need to install it).
+
+To setup which card you're running first i recommend to setup `DISABLE_LAYER_AMD_SWITCHABLE_GRAPHICS_1=1` if one of your cards is a AMD one. Because the AMD driver will try to autoload the "correct" driver, that in most cases isn't the one that you want to use.
+
+Then you can specify the path of the ICD files that you want to load using the `VK_ICD_FILENAMES` variable. Normally those ICD files are located at `/usr/share/vulkan/icd.d/` and you can browse too see what drivers are available.
+
+The team at the Arch Linux Wiki did a great job explaining how the ICD loader works and what all options do. [Check out](https://wiki.archlinux.org/title/Vulkan).
+
+> I'm currently working on a (independent of protonlaunch) script to fix that issue since I have a laptop with a switchable graphics (AMD / NVIDIA). Stay tune for news soon.
 
 # Other options
 
