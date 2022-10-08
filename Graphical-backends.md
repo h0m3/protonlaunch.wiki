@@ -4,9 +4,9 @@
 
 Microsoft developed [DirectX](https://en.wikipedia.org/wiki/DirectX) as a graphical backend for its operating system and game console and a lot of games today run over that API. Specially games that are focused on the Microsoft environment.
 
-But well... DirectX is not available on Linux or any other operating system, that is expected. Linux and BSD rely on Vulkan and OpenGL and MacOS rely on Metal.
+But well... DirectX is not available on Unix or any other operating system, that is expected. Linux and BSD rely on Vulkan and OpenGL and MacOS rely on Metal.
 
-And there is where those names come from, those are softwares that translate DirectX calls to OpenGL or Vulkan calls to be ran on Linux and there's a reason why there are so many of them.
+And there is where those names come from, those are softwares that translate DirectX calls to OpenGL or Vulkan calls to be ran on Unix and there's a reason why there are so many of them.
 
 # WineD3D
 
