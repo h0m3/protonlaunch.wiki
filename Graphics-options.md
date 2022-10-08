@@ -39,3 +39,7 @@ Similar to DLSS, DXR is experimental and may not work or break your game.
 # Multiple GPUs
 
 To be written :)
+
+# Other options
+
+You can check out most options on the [Proton official repository](https://github.com/ValveSoftware/Proton/#runtime-config-options), [vkd3d repository](https://github.com/ValveSoftware/vkd3d), [dxvk repository](https://github.com/doitsujin/dxvk) and the Wine environment variable [documentation](https://simpler-website.pages.dev/html/2021/1/wine-environment-variables/).
