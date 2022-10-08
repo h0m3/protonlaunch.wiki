@@ -73,3 +73,5 @@ A even shorter and simple way to run is just type `env PROTONPREFIX="${HOME}/ass
 Most of what i've talked about here is translatable to running wine directly. Since proton is based on wine and protonlaunch tries to minick most of Wine structure those procedures can be easily expanded to be used directly with [wine](https://www.winehq.org/).
 
 You should install a single application on each prefix. Prefixes are very cheap in disk storage and since you may need to install specific patches for your programs or set specific Windows versions so you don't want a program messing with another and breaking everything. Its a good practice to create a environment for each software on Wine and Proton.
+
+If you're familiar with [docker](https://www.docker.com/) you already know that you dont run your webserver in the same container as your database. Wine / Proton follows the same principle.
