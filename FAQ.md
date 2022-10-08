@@ -42,7 +42,7 @@ By default protonlaunch will automatically detect and use the newest version of 
 If you have more than one Proton installation on your Steam or need to use a specific version, you can set the `PL_PROTON_VERSION` variable to the version you want to run, you can run different versions for different prefixes.
 
 ``` bash
-env _PROTON_VERSION="Proton 6.3" protonlaunch your-program
+env PL_PROTON_VERSION="Proton 6.3" protonlaunch your-program
 ```
 
 The version specified is the name of the *proton* folder on `your-steam-library/steamapps/common/`.
