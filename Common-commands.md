@@ -1,4 +1,4 @@
-Wine includes a battery of common commands to help you manage your prefix and applications. This commands aren't limited of protonlaunch not even proton, and will even work on pure wine.
+Wine includes a battery of common commands to help you manage your prefix and applications. This commands aren't limited of protonlaunch not even proton, and will even work on pure wine. There's no need to install any application on your prefix.
 
 # Wine Config
 
